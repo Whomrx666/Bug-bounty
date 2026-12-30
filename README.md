@@ -1,13 +1,13 @@
 # Bug Bounty Assistant v4.0.4
-![bug-bounty preview](bug-bounty.jpg)
+![bug-bounty preview](Bug-bounty.jpg)
 
 <p align="center">
-  <strong>35-Module Automated Recon & Vulnerability Assessment Framework – Cyberpunk Neon Edition</strong><br>
-  <em>"Automate the hunt, illuminate the attack surface, secure the web." – Mr.X</em>
+  <strong>35-Module Automated Recon & Vulnerability Assessment Framework â€“ Cyberpunk Neon Edition</strong><br>
+  <em>"Automate the hunt, illuminate the attack surface, secure the web." â€“ Mr.X</em>
 </p>
 
 ## Introduction
-**Bug Bounty Assistant v4.0.4** is a modular, automated reconnaissance and vulnerability assessment tool built for ethical hackers and bug bounty hunters. It features **35 modular security checks** covering HTTP status, security headers, SSL/TLS, self-contained subdomain enumeration, directory discovery, open redirect, XSS, SQLi, CORS, clickjacking, cookie flags, DNS records, WHOIS, HTTP methods, directory traversal, LFI/RFI, backup files, rate limiting, API endpoints, JS analysis, port scanning, CMS checks, and more. With its cyberpunk box-art terminal UI, built-in vulnerability database, weighted risk scoring (`0–100`), and multi-format reporting (TXT, JSON, HTML, CSV), it runs smoothly on **Termux (Android)**, Linux, and Windows—**no root required**.
+**Bug Bounty Assistant v4.0.4** is a modular, automated reconnaissance and vulnerability assessment tool built for ethical hackers and bug bounty hunters. It features **35 modular security checks** covering HTTP status, security headers, SSL/TLS, self-contained subdomain enumeration, directory discovery, open redirect, XSS, SQLi, CORS, clickjacking, cookie flags, DNS records, WHOIS, HTTP methods, directory traversal, LFI/RFI, backup files, rate limiting, API endpoints, JS analysis, port scanning, CMS checks, and more. With its cyberpunk box-art terminal UI, built-in vulnerability database, weighted risk scoring (`0â€“100`), and multi-format reporting (TXT, JSON, HTML, CSV), it runs smoothly on **Termux (Android)**, Linux, and Windowsâ€”**no root required**.
 
 ## Installation
 ```bash
@@ -15,7 +15,7 @@ $ pkg update -y && pkg upgrade -y
 $ pkg install git python -y
 $ git clone https://github.com/Whomrx666/Bug-bounty.git
 $ cd Bug-bounty
-$ python install.py
+$ python3 install.py
 ```
 
 ## Run manually
@@ -26,27 +26,27 @@ $ python3 bug-bounty.py
 > **Note:** `dnspython` is optional for basic checks, but required for full DNS enumeration, DNS record inspection (`F17`), and self-contained subdomain brute-force/AXFR (`F05`).
 
 ## Update Highlights (v4.0.4)
-- **v4.0.2** – Auto-clear screen after each Enter, automatic banner + menu refresh.
-- **v4.0.3** – Subdomain enumeration is now **100% self-contained** (no crt.sh or third-party API dependency).
-- **v4.0.4** – Bugfix pack: `dnspython` 1.x/2.x compatibility, guarded Geo-DNS lookup, corrected `security.txt` semantics, multi-`Set-Cookie` parsing, DNS-guarded port scanner, and hostname guards.
+- **v4.0.2** â€“ Auto-clear screen after each Enter, automatic banner + menu refresh.
+- **v4.0.3** â€“ Subdomain enumeration is now **100% self-contained** (no crt.sh or third-party API dependency).
+- **v4.0.4** â€“ Bugfix pack: `dnspython` 1.x/2.x compatibility, guarded Geo-DNS lookup, corrected `security.txt` semantics, multi-`Set-Cookie` parsing, DNS-guarded port scanner, and hostname guards.
 
 ## Features
-- **35 Modular Security Checks** – Independent scan modules with color-coded severity and live execution timers.
-- **Self-Contained Subdomain Enumeration** – 115+ built-in subdomain wordlist, multithreaded DNS brute-force, wildcard DNS false-positive filtering, and AXFR zone transfer attempt.
-- **Vulnerability Database** – Built-in risk explanations and remediation/mitigation guidance for every module.
-- **Weighted Risk Scoring Engine** – Calculates an overall security score (`0–100`) using severity weights (`CRITICAL: 30`, `HIGH: 15`, `MEDIUM: 8`, `LOW: 3`, `INFO: 0`).
-- **Quick Scan & Full Scan** – Run all 35 modules or the top 15 critical checks in one go.
-- **Multi-Format Reporting** – Export findings as detailed **TXT**, structured **JSON**, neon-styled **HTML**, or **CSV** summary.
-- **Smart Risk Status Classification** – Automatically categorizes findings as `SAFE`, `VERIFY`, or `UNKNOWN`.
-- **Resilient Networking** – Rotating User-Agents, retry logic, and graceful fallbacks when optional services or DNS fail.
-- **Cyberpunk Box-Art UI** – ANSI neon colors via `colorama`, animated loading screen, matrix-style progress bar, and auto-clear terminal flow.
-- **Termux Optimized** – Lightweight, pure Python, works on Android without root.
+- **35 Modular Security Checks** â€“ Independent scan modules with color-coded severity and live execution timers.
+- **Self-Contained Subdomain Enumeration** â€“ 115+ built-in subdomain wordlist, multithreaded DNS brute-force, wildcard DNS false-positive filtering, and AXFR zone transfer attempt.
+- **Vulnerability Database** â€“ Built-in risk explanations and remediation/mitigation guidance for every module.
+- **Weighted Risk Scoring Engine** â€“ Calculates an overall security score (`0â€“100`) using severity weights (`CRITICAL: 30`, `HIGH: 15`, `MEDIUM: 8`, `LOW: 3`, `INFO: 0`).
+- **Quick Scan & Full Scan** â€“ Run all 35 modules or the top 15 critical checks in one go.
+- **Multi-Format Reporting** â€“ Export findings as detailed **TXT**, structured **JSON**, neon-styled **HTML**, or **CSV** summary.
+- **Smart Risk Status Classification** â€“ Automatically categorizes findings as `SAFE`, `VERIFY`, or `UNKNOWN`.
+- **Resilient Networking** â€“ Rotating User-Agents, retry logic, and graceful fallbacks when optional services or DNS fail.
+- **Cyberpunk Box-Art UI** â€“ ANSI neon colors via `colorama`, animated loading screen, matrix-style progress bar, and auto-clear terminal flow.
+- **Termux Optimized** â€“ Lightweight, pure Python, works on Android without root.
 
 ## Menu Options
 | #  | Command / Option | Description |
 |----|------------------|-------------|
-| 01–35 | Individual Modules | Run any specific security check from the 35-module list |
-| 36 | Run All Modules (1–35) | Execute the complete security assessment suite |
+| 01â€“35 | Individual Modules | Run any specific security check from the 35-module list |
+| 36 | Run All Modules (1â€“35) | Execute the complete security assessment suite |
 | 37 | Quick Scan (Top 15 Checks) | Run the 15 highest-priority security checks |
 | 38 | View Vulnerability Database | Display the built-in vulnerability reference summary |
 | 39 | Export Report | Save results as TXT, JSON, HTML, or CSV |
@@ -95,20 +95,20 @@ $ python3 bug-bounty.py
 1. **Install** dependencies using the commands above.
 2. **Run** `python3 bug-bounty.py` to start the assistant.
 3. **Enter target URL** when prompted (e.g., `https://example.com`).
-4. **Select a module** (`01–35`) to run a single check, or choose:
+4. **Select a module** (`01â€“35`) to run a single check, or choose:
    - `36` for a **Full Scan** of all 35 modules.
    - `37` for a **Quick Scan** of the top 15 critical checks.
    - `38` to view the **Vulnerability Database**.
    - `39` to **Export** the current report.
-5. **Review results** – Each module prints its status (`SAFE` / `VERIFY` / `UNKNOWN`), severity level, risk explanation, and mitigation advice.
-6. **Export Report** – Choose TXT (detail), JSON, HTML (cyberpunk styled), or CSV summary. Files are saved with the `cyberbb_<timestamp>` prefix.
-7. **Exit** – Select `00` or press `Ctrl+C` to terminate safely.
+5. **Review results** â€“ Each module prints its status (`SAFE` / `VERIFY` / `UNKNOWN`), severity level, risk explanation, and mitigation advice.
+6. **Export Report** â€“ Choose TXT (detail), JSON, HTML (cyberpunk styled), or CSV summary. Files are saved with the `cyberbb_<timestamp>` prefix.
+7. **Exit** â€“ Select `00` or press `Ctrl+C` to terminate safely.
 
 ## Scoring & Classification
-- **SAFE** – Check passed or no issue detected.
-- **VERIFY** – Requires manual verification / potential finding.
-- **UNKNOWN** – Check errored or could not complete.
-- **Security Score** – Starts at `100`, deducting weighted severity points for every `VERIFY` finding.
+- **SAFE** â€“ Check passed or no issue detected.
+- **VERIFY** â€“ Requires manual verification / potential finding.
+- **UNKNOWN** â€“ Check errored or could not complete.
+- **Security Score** â€“ Starts at `100`, deducting weighted severity points for every `VERIFY` finding.
 
 ## Observation
 This tool is intended for **educational and authorized security testing purposes only**. Always obtain explicit written permission before scanning or testing any domain, server, or application you do not own. The author assumes no responsibility for any misuse, service disruption, legal consequences, or damage arising from the use of this tool.
